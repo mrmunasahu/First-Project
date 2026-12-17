@@ -1,2 +1,3 @@
-# First-Project
-Just+a+testing+project
+# First Project
+
+Introductory Python & GitHub setup repository (`testing+python.py`).
